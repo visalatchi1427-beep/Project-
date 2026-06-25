@@ -1,0 +1,6 @@
+{
+  "name": "Study Guide Generator",
+  "description": "Transform text, notes, or copy-pasted textbook material into comprehensive interactive summaries, key concepts, flashcards, quizzes, and a structured study plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
